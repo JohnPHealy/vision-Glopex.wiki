@@ -1,0 +1,4 @@
+the first ideas for the level where pretty basic, I wanted to go with the creepy attic aesthetic that is usually shown in horror movies, but I was very undecided between the temporal setting, which would have also impacted the way that the torch would have worked (a lantern has a different area of effect than a flashlight). in the end I decided to use semi modern setting.
+
+In the drawn draft of the level there where a lot more open spaces, I realized that that wouldn't fit with the idea of claustrophobic environment that I had in mind, so I changed it by making a small corridor which led to an area with a central "obstacle" that you could go around. As for the arena, the first iteration featured a big empty plane with no walls, ultimatelly that needed to be changed because player wouldn't get on it.
+
