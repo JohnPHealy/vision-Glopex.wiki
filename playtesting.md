@@ -1,0 +1,2 @@
+During the playtesting session, some of the problems reported where caused by the delay between the use of parsec and unity, this impacted the use of the torch mechanic which felt unresponsive.
+sadly I implemented the enemy damaging mechanic after the playtesting session.
